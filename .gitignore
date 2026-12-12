@@ -1,0 +1,18 @@
+# Upstream engine: separate git clone, updated via its own git
+mcp/poe2-build-engine/
+
+# Python
+.venv/
+**/__pycache__/
+*.pyc
+
+# Engine cache / logs
+**/data/cache/
+*.log
+
+# Local config with absolute paths (commit a sanitized .example copy instead)
+.agents/mcp_config.json
+
+# OS
+Thumbs.db
+desktop.ini
