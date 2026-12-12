@@ -18,7 +18,8 @@ mcp/
 .agents/mcp_config.json
 *.bak
 
-# Local screenshots, temp files & archives
+# Local screenshots, temp files, copyrighted patch text & archives
+docs/patch-notes-1.0.md
 Pob2_image/
 *.zip
 *.tmp
