@@ -2,6 +2,17 @@
 
 One entry per phase. Values come from tool output, never from memory.
 
+## Template
+### YYYY-MM-DD HH:mm — Phase X
+- Engine git HEAD:
+- Engine-embedded PoB 2 version / tree ID:
+- Desktop PoB 2 version:
+- `poe2-engine audit` result (PASS/PARTIAL/FAIL rows):
+- `poe2-engine update` watchlist (verbatim):
+- Archives available (tier / playstyle / date):
+- Key outputs / decision:
+- Open `[unverified]` items:
+
 ### 2026-12-12 — Phase 0 (manual, user terminal output)
 - Engine git HEAD: c5182153951d7fdd052c70963b495707f8668c49 (v1.0.0-6-gc518215); equals origin/main after `git fetch`
 - Engine-embedded PoB 2 version / tree ID: not recorded yet (read from the `poe2-engine audit` title)
@@ -14,18 +25,6 @@ One entry per phase. Values come from tool output, never from memory.
 - `--playstyle`: present on `build`, absent on `guide`
 - `.agents\mcp_config.json`: points to `mcp\poe2-build-engine\.venv\Scripts\poe2-engine-mcp.exe`
 - Open `[unverified]` items: agy loads GEMINI.md + skills (STEP 0 test), PoB 2 1.0 data (Phase 1)
-
-## Template
-### YYYY-MM-DD HH:mm — Phase X
-- Engine git HEAD:
-- Engine-embedded PoB 2 version / tree ID:
-- Desktop PoB 2 version:
-- `poe2-engine audit` result (PASS/PARTIAL/FAIL rows):
-- `poe2-engine update` watchlist (verbatim):
-- Archives available (tier / playstyle / date):
-- Key outputs / decision:
-- Open `[unverified]` items:
-
 
 ### 2026-12-12 08:45 — Phase 0 (Inventory)
 - Engine git HEAD: `c5182153951d7fdd052c70963b495707f8668c49` (`v1.0.0-6-gc518215`, equal to `origin/main`)
@@ -103,7 +102,7 @@ One entry per phase. Values come from tool output, never from memory.
   - Generated Act 1 → Endgame leveling pack (`poe2_generate_guide`: `leveling_shaman_essence_drain_20261212_102915`) and saved timestamped copies into `builds\20261212-104000_*`.
   - Saved `league_start` `Shaman — Essence Drain` (`builds\20261212-104000_shaman_essence_drain_league_start.xml`: 77,387 DPS, 45,985 EHP, 16.2 `sc` maps/hr, `Chaos Inoculation`, 0 uniques) and `mid_game` transition `Shaman — Detonate Dead` (`builds\20261212-104000_shaman_detonate_dead_mid_game.xml`: 876,619 DPS, 24,866 EHP, 18.2 maps/hr, 91.7% boss kill / 25.0s TTK, `The Taming`).
   - CLI `audit-pob` on both final XMLs: `Potential Stat-Padding Flags: None`. (`poe2_audit_pob` MCP wrapper threw `AttributeError: 'PoBDiffReport' object has no attribute 'to_dict'`.)
-  - `C:\Users\admin\Documents\My Games\Path of Exile 2\BuildPlanner` does not exist yet (`Test-Path: False`); awaiting approval before installing `.build` files.
+  - `%USERPROFILE%\Documents\My Games\Path of Exile 2\BuildPlanner` does not exist yet (`Test-Path: False`); awaiting approval before installing `.build` files.
 - Open `[unverified]` items: `The Taming` and rare prices `[unverified — pre-Day-2 price]`; Desktop PoB 2 parity & in-game check pending Phase 5.
 
 
@@ -113,7 +112,7 @@ One entry per phase. Values come from tool output, never from memory.
 - Desktop PoB 2 version: `0.25.0`
 - `poe2-engine audit` result (PASS/PARTIAL/FAIL rows): 9 PASS, 0 PARTIAL, 0 FAIL
 - Key outputs / decision:
-  - Backed up `C:\Users\admin\Documents\My Games\Path of Exile 2\BuildPlanner\` to `.backups\20261212-104800_BuildPlanner\` and installed all 6 `.build` loadouts (`Shaman Essence Drain - 01..06`).
+  - Backed up `%USERPROFILE%\Documents\My Games\Path of Exile 2\BuildPlanner\` to `.backups\20261212-104800_BuildPlanner\` and installed all 6 `.build` loadouts (`Shaman Essence Drain - 01..06`).
   - Phase 5 automated checks:
     - Red-text scan: 0 unparsed gems/weapon/armour/jewellery lines; only `Reactive Growth` (`Adapt to the highest Elemental Damage Type...`), `Avatar of Evolution` (`Adaptations have a duration of 5 seconds`), and Charm trigger lines (`Frozen/Stunned/Bleeding`) are unparsed in `ModCache.lua` (underestimates mitigation).
     - Rules: Spirit (`110/150` ED, `181/204` DD), Resists (`75/75/75/CI` ED, `75/75/75/75` DD), Passives/Ascendancy/WS (`111/6/24-23` ED, `115/8/0` DD) all legal; note optional `Dark Effigy` (ED) / `Flame Wall` (DD) can be omitted to stay strictly `<= 3` boss buttons.
@@ -137,7 +136,7 @@ One entry per phase. Values come from tool output, never from memory.
 - `poe2-engine audit` result (PASS/PARTIAL/FAIL rows): 9 PASS, 0 PARTIAL, 0 FAIL
 - Key outputs / decision:
   - User approved Phase 5 parity (`0.25.0-9a094f8` vs `v0.25.0-28-g63297b1`, 1 harmless WS2 passive warning) and cleanup.
-  - Deleted 6 stray root `.build` copies; verified 6 backup `.build` files remain in `builds\20261212-104000_poe2_build_planner\` and 6 installed copies in `C:\Users\admin\Documents\My Games\Path of Exile 2\BuildPlanner\`.
+  - Deleted 6 stray root `.build` copies; verified 6 backup `.build` files remain in `builds\20261212-104000_poe2_build_planner\` and 6 installed copies in `%USERPROFILE%\Documents\My Games\Path of Exile 2\BuildPlanner\`.
   - Final build: `Druid / Shaman — Essence Drain` (`league_start`, `0` uniques) → `Druid / Shaman — Detonate Dead` (`mid_game` transition); same-class pivot `Druid / Oracle` (or `Shaman — Oil Barrage`).
 - Open `[unverified]` items: In-game `.build` import & map test; live poe.ninja 1.0 pricing; external creator PoB reference; Acts 5–6 Spirit/resist quest locations; `Reactive Growth` unparsed `10% less Elemental Damage taken` in `ModCache.lua`.
 
@@ -170,7 +169,7 @@ One entry per phase. Values come from tool output, never from memory.
   - Zero `unlockConstraint` ghost nodes in all regenerated XMLs. Awaiting approval to overwrite `BuildPlanner\` `.build` files after backup.
 - Open `[unverified]` items: In-game check of updated `.build` loadouts; live poe.ninja 1.0 pricing.
 
-- Installed updated `20261212-202500` `.build` pack (6 files, `20:23:04`) into `C:\Users\admin\Documents\My Games\Path of Exile 2\BuildPlanner\` after backing up to `.backups\20261212-202600_BuildPlanner\`.
+- Installed updated `20261212-202500` `.build` pack (6 files, `20:23:04`) into `%USERPROFILE%\Documents\My Games\Path of Exile 2\BuildPlanner\` after backing up to `.backups\20261212-202600_BuildPlanner\`.
 
 
 ### 2026-12-13 00:25 — Pre-Push Audit & Docs Cleanup
@@ -183,3 +182,14 @@ One entry per phase. Values come from tool output, never from memory.
   - Updated `.gitignore` (OS/IDE/temp/secrets/`Pob2_image/`/`*.zip`/`*.bak`), added sanitized `.agents\mcp_config.example.json`, added `README.md`, updated `INSTALL.md` and `docs\ENGINE-CHEATSHEET.md`, and archived `builds\chayula-1.0-plan.md` notice.
   - Restored `docs\patch-notes-1.0.md` in git index (`git reset HEAD`); kept `.agents\mcp_config.json.bak` and `.backups\20261212-202600_BuildPlanner\*` unstaged/untracked from git while keeping files on disk.
   - Secret scan: 0 matches. Ready for commit & push to `origin/main`.
+
+### 2026-12-13 00:35 — Review Findings & Phase 5 Re-Verification
+- Engine git HEAD: `6a6e75522916f829da2730df8c7c411719acb465` (`v1.0.0-17-g6a6e7552`)
+- Engine-embedded PoB 2 version / tree ID: `0.25.0` (`v0.25.0-28-g63297b1`) / Tree `1_0`
+- Desktop PoB 2 version: `0.25.0-9a094f8`
+- `poe2-engine audit` result (PASS/PARTIAL/FAIL rows): 9 PASS, 0 PARTIAL, 0 FAIL
+- Key outputs / decision:
+  - Completed automated Phase 5 verification across `20261212-202500` artifacts (`unified_guide`, `L92`, `L65`, `detonate_dead_mid_game`): `0` bad nodes, `0` ghost nodes, `0` missing gems, `75/75/75/75%` resists, positive unreserved Spirit (`44`/`98`/`23`), `Potential Stat-Padding Flags: None` (`L92` and `DD`). Unparsed red lines limited to `Reactive Growth`, `Avatar of Evolution`, `Bhatair's Storm`, `Morgana, the Storm Seer`, `Bashing Beast` (Stage 3), and Charm triggers.
+  - Proven Desktop vs Headless parity root cause on `104000_shaman_essence_drain_league_start.xml`: Headless `v0.25.0-28-g63297b1` computes `46,260.44` ED DoT (`+14.4%` vs Desktop `0.25.0-9a094f8` `40,452.9`), `9,834` ES (`-290`), `6,577` Evasion (`-313`), and injects `enemyIsBoss="Pinnacle"`, `resistancePenalty=-60`, `inDemonForm=true`, plus 9 quest flags in memory. Documented in `README.md` to treat engine DPS as ~9% upper bound.
+  - Cosmetic cleanup: moved `## Template` to top of `builds\run-log.md`, redacted `%USERPROFILE%\` paths in `builds\run-log.md`, standardized `docs\ENGINE-CHEATSHEET.md` to `6a6e7552`, and updated `INSTALL.md` audit expectation wording.
+- Open `[unverified]` items: Decision on `docs\patch-notes-1.0.md` (private repo vs untrack); optional Desktop PoB 2 check of `20261212-202500`; in-game `.build` import & map test; live `poe.ninja` pricing; creator-PoB reference check.

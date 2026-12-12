@@ -12,7 +12,7 @@
 2. Replace `<WORKSPACE_ROOT>` with your local checkout path (e.g. `D:\\github\\poe2-chayula-1.0`).
 
 ## Verification & Usage
-1. Check engine mechanical coverage (expected: `9/9 PASS` on `Tree 1_0`):
+1. Check engine mechanical coverage (expected: all `audit` rows `PASS` on `Tree 1_0`; row count varies by engine version):
    ```powershell
    .\mcp\poe2-build-engine\.venv\Scripts\poe2-engine.exe audit
    ```

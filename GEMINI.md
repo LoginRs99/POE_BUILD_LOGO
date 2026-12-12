@@ -11,6 +11,7 @@
 ## Skills
 - ALWAYS activate `poe2-build-selector` for PoE 2 build selection, benchmarking, PoB evaluation, guide generation and verification.
 - Activate `poe2-chayula-architect` ONLY while Acolyte of Chayula is a candidate or the chosen build.
+- Activate `poe2-upgrade-coach` for gear upgrades, ladder comparison and pivot checks after a build is chosen (requires `poe2-mcp`).
 
 ## Ground Truth (priority order)
 1. `docs/patch-notes-1.0.md` + `docs/hotfixes-1.0.md`. On the same item, the later hotfix wins.
