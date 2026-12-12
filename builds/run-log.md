@@ -171,3 +171,15 @@ One entry per phase. Values come from tool output, never from memory.
 - Open `[unverified]` items: In-game check of updated `.build` loadouts; live poe.ninja 1.0 pricing.
 
 - Installed updated `20261212-202500` `.build` pack (6 files, `20:23:04`) into `C:\Users\admin\Documents\My Games\Path of Exile 2\BuildPlanner\` after backing up to `.backups\20261212-202600_BuildPlanner\`.
+
+
+### 2026-12-13 00:25 — Pre-Push Audit & Docs Cleanup
+- Engine git HEAD: `6a6e75522916f829da2730df8c7c411719acb465` (`v1.0.0-17-g6a6e7552`)
+- Engine-embedded PoB 2 version / tree ID: `0.25.0` (`v0.25.0-28-g63297b1`) / Tree `1_0`
+- Desktop PoB 2 version: `0.25.0-9a094f8`
+- `poe2-engine audit` result (PASS/PARTIAL/FAIL rows): 9 PASS, 0 PARTIAL, 0 FAIL
+- Key outputs / decision:
+  - Backed up `.gitignore`, `docs\ENGINE-CHEATSHEET.md`, `INSTALL.md`, `builds\chayula-1.0-plan.md` to `.backups\20261213-002500_*`.
+  - Updated `.gitignore` (OS/IDE/temp/secrets/`Pob2_image/`/`*.zip`/`*.bak`), added sanitized `.agents\mcp_config.example.json`, added `README.md`, updated `INSTALL.md` and `docs\ENGINE-CHEATSHEET.md`, and archived `builds\chayula-1.0-plan.md` notice.
+  - Restored `docs\patch-notes-1.0.md` in git index (`git reset HEAD`); kept `.agents\mcp_config.json.bak` and `.backups\20261212-202600_BuildPlanner\*` unstaged/untracked from git while keeping files on disk.
+  - Secret scan: 0 matches. Ready for commit & push to `origin/main`.

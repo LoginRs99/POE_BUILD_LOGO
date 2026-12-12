@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "poe2-mcp": {
+      "command": "<WORKSPACE_ROOT>\\mcp\\poe2-mcp\\.venv\\Scripts\\poe2-mcp.exe",
+      "args": []
+    },
+    "poe2-build-engine": {
+      "command": "<WORKSPACE_ROOT>\\mcp\\poe2-build-engine\\.venv\\Scripts\\poe2-engine-mcp.exe",
+      "args": []
+    }
+  }
+}

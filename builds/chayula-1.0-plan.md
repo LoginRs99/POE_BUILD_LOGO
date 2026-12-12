@@ -1,5 +1,6 @@
 # Dreamer's Herald — Acolyte of Chayula (PoE 2 1.0 Pre-Launch Plan)
 
+> **Archival Notice (2026-12-12):** Kept for reference only. In PoB 2 `0.25.0` (`Tree 1_0`), `Herald of Chayula` and `Dreamer's Wrath` remained unmodelled in `Data/Skills/*.lua` (`N/A`), so under `poe2-chayula-architect` Exit Criterion #1 we pivoted to **Druid / Shaman — Essence Drain** (`league_start`) → **Detonate Dead** (`mid_game`). See `builds/run-log.md`.
 > **Status:** `1.0 NOT LIVE` (PoB 2 is on `0.24.0` / tree `0_5`; 1.0 tree, `Herald of the Dreamer`, and `Dreamer's Wrath` are not yet in PoB 2).
 > **Provisional Notice:** All numeric values, gem links, breakpoints, and progression stages below are **provisional** until PoB 2 1.0 data is live and simulated via MCP. Mechanics not explicitly confirmed in `docs/patch-notes-1.0.md` are tagged `[unverified]`.
 

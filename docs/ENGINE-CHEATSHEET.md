@@ -1,6 +1,6 @@
 # poe2-build-engine Cheat Sheet
 
-Verified against `JoeMarsh/Pathofexile2BuildEngine` commit c518215 (engine version 1.0.0) on Dec 12, 2026, from its README and `cli.py` / `mcp_server.py`. The repo changes fast: re-check with `poe2-engine <command> --help` after every update. Anything not listed here is unverified.
+Verified against `JoeMarsh/Pathofexile2BuildEngine` commit `6a6e7552` (`v1.0.0-17-g6a6e7552`) on Dec 12–13, 2026, from its README and `cli.py` / `mcp_server.py`. The repo changes fast: re-check with `poe2-engine <command> --help` after every update. Anything not listed here is unverified.
 
 ## CLI commands present
 extract, economy, catalog, evaluate, optimize, leveling, guide, sim, train, best, combos, discover-combos, build, improve, ui, audit, audit-exports, audit-pob, setup, update, mcp-config, export-site.
@@ -34,5 +34,6 @@ Several tools accept `playstyle`; confirm per tool in the schema.
 - Console shows mojibake (`Ôöé`) for box characters; harmless. Optional fix per session: `[Console]::OutputEncoding = [System.Text.Encoding]::UTF8`.
 
 ## Known gaps
-- A downloaded `trained-archives.zip` may hold balanced archives only. `[unverified]`
-- `audit` row count varies by version.
+- `poe2-engine build` CLI (without `--from-archive`) throws `NameError: name 'use_combos' is not defined` at `cli.py:1100` (`c518215`–`6a6e7552`). Use `poe2-engine train` or MCP `poe2_find_build_for(from_archive=False)` instead.
+- `poe2_audit_pob` MCP wrapper throws `AttributeError: 'PoBDiffReport' object has no attribute 'to_dict'` (`c518215`–`6a6e7552`). Use CLI `.\.venv\Scripts\poe2-engine.exe audit-pob <code_or_xml>` instead.
+- `audit` row count varies by version (`9` rows on `Tree 1_0`).

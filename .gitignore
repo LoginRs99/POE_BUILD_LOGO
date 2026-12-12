@@ -1,18 +1,44 @@
-# Upstream engine: separate git clone, updated via its own git
+# Upstream engines: separate git clones, updated via their own git
 mcp/
-backups/
+.backups/
+
 # Python
 .venv/
+**/.venv/
 **/__pycache__/
 *.pyc
+*.pyo
+*.pyd
 
 # Engine cache / logs
 **/data/cache/
 *.log
 
-# Local config with absolute paths (commit a sanitized .example copy instead)
+# Local config with absolute paths (commit sanitized .example copy instead)
 .agents/mcp_config.json
+*.bak
 
-# OS
+# Local screenshots, temp files & archives
+Pob2_image/
+*.zip
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Secrets / credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+credentials.json
+serviceAccountKey.json
+
+# OS & IDE
+.DS_Store
 Thumbs.db
 desktop.ini
+.vscode/
+.idea/
