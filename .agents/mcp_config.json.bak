@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "poe2-build-engine": {
+      "command": "D:\\github\\poe2-chayula-1.0\\mcp\\poe2-build-engine\\.venv\\Scripts\\poe2-engine-mcp.exe",
+      "args": []
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # Upstream engine: separate git clone, updated via its own git
-mcp/poe2-build-engine/
-
+mcp/
+backups/
 # Python
 .venv/
 **/__pycache__/

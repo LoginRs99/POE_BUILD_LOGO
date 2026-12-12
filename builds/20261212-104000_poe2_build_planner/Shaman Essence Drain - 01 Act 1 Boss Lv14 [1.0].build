@@ -1,0 +1,164 @@
+{
+  "ascendancy": "Druid2",
+  "author": "PoE2 Build Engine",
+  "description": "Stage 1/6: Act 1 Boss (Level 14)\nMain Skill: Maul (Uncut Gem Tier 0)\nSupports: Concentrated Area, Rapid Attacks I\nSpirit Buffs: Iron Ward\nGear Profile: Talisman / life_armour\nTarget Stats: DPS 396 | Life 661 / ES 51 | Res 75/75/75%\nRespecs from previous stage: 0 passive nodes\nLeveling Skill: Keep using Maul until pivoting to Essence Drain at Lv 65.",
+  "inventory_slots": [
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Ring I\nSapphire Ring}}\n\n<rgb(136, 136, 255)>{+24% to Cold Resistance}\n<rgb(136, 136, 255)>{+46 to maximum Life}\n<rgb(136, 136, 255)>{Adds 6 to 10 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{+16% to Fire Resistance}\n<rgb(136, 136, 255)>{+16% to Lightning Resistance}\n<rgb(136, 136, 255)>{+10 to Dexterity}",
+      "inventory_id": "Ring1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Ring II\nSapphire Ring}}\n\n<rgb(136, 136, 255)>{+24% to Cold Resistance}\n<rgb(136, 136, 255)>{+46 to maximum Life}\n<rgb(136, 136, 255)>{Adds 6 to 10 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{+16% to Cold Resistance}\n<rgb(136, 136, 255)>{+16% to Lightning Resistance}\n<rgb(136, 136, 255)>{+10 to Intelligence}",
+      "inventory_id": "Ring2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Amulet\nLunar Amulet}}\n\n<rgb(136, 136, 255)>{+24 to maximum Energy Shield}\n<rgb(136, 136, 255)>{+48 to maximum Life}\n<rgb(136, 136, 255)>{+27 to maximum Energy Shield}\n<rgb(136, 136, 255)>{16% increased Armour}\n<rgb(136, 136, 255)>{+6 to all Attributes}\n<rgb(136, 136, 255)>{+16% to Fire Resistance}\n<rgb(136, 136, 255)>{18% increased Mana Regeneration Rate}",
+      "inventory_id": "Amulet1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Belt\nWide Belt}}\n\n<rgb(136, 136, 255)>{Has 1 Charm Slot}\n<rgb(136, 136, 255)>{24% increased Flask Charges gained}\n<rgb(136, 136, 255)>{+57 to maximum Life}\n<rgb(136, 136, 255)>{+112 to Armour}\n<rgb(136, 136, 255)>{+16% to Fire Resistance}\n<rgb(136, 136, 255)>{+16% to Cold Resistance}\n<rgb(136, 136, 255)>{+10 to Strength}",
+      "inventory_id": "Belt1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Weapon\nCinderbark Talisman}}\n\n<rgb(136, 136, 255)>{60% increased Flammability Magnitude}\n<rgb(136, 136, 255)>{52% increased Physical Damage}\n<rgb(136, 136, 255)>{Adds 17 to 29 Physical Damage}\n<rgb(136, 136, 255)>{8% increased Attack Speed}\n<rgb(136, 136, 255)>{+2 to Level of all Melee Skills}",
+      "inventory_id": "Weapon1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Helm\nSoldier Greathelm}}\n\n<rgb(136, 136, 255)>{+55 to maximum Life}\n<rgb(136, 136, 255)>{+73 to Armour}\n<rgb(136, 136, 255)>{28% increased Armour}\n<rgb(136, 136, 255)>{+16% to Fire Resistance}\n<rgb(136, 136, 255)>{+16% to Cold Resistance}\n<rgb(136, 136, 255)>{+10 to Intelligence}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Chest\nIron Cuirass}}\n\n<rgb(136, 136, 255)>{+65 to maximum Life}\n<rgb(136, 136, 255)>{+102 to Armour}\n<rgb(136, 136, 255)>{30% increased Armour}\n<rgb(136, 136, 255)>{+16% to Cold Resistance}\n<rgb(136, 136, 255)>{+16% to Lightning Resistance}\n<rgb(136, 136, 255)>{+26% of Armour also applies to Elemental Damage}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Gloves\nRiveted Mitts}}\n\n<rgb(136, 136, 255)>{+48 to maximum Life}\n<rgb(136, 136, 255)>{Adds 6 to 10 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{28% increased Armour}\n<rgb(136, 136, 255)>{+16% to Lightning Resistance}\n<rgb(136, 136, 255)>{+16% to Cold Resistance}\n<rgb(136, 136, 255)>{6% increased Attack Speed}",
+      "inventory_id": "Gloves1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Boots\nIron Greaves}}\n\n<rgb(136, 136, 255)>{10% increased Movement Speed}\n<rgb(136, 136, 255)>{+48 to maximum Life}\n<rgb(136, 136, 255)>{28% increased Armour}\n<rgb(136, 136, 255)>{+16% to Fire Resistance}\n<rgb(136, 136, 255)>{+16% to Lightning Resistance}\n<rgb(136, 136, 255)>{+20% of Armour also applies to Elemental Damage}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Weapon\nCinderbark Talisman}}\n\n<rgb(136, 136, 255)>{60% increased Flammability Magnitude}\n<rgb(136, 136, 255)>{52% increased Physical Damage}\n<rgb(136, 136, 255)>{Adds 17 to 29 Physical Damage}\n<rgb(136, 136, 255)>{8% increased Attack Speed}\n<rgb(136, 136, 255)>{+2 to Level of all Melee Skills}",
+      "inventory_id": "Weapon2",
+      "slot_x": 0
+    }
+  ],
+  "name": "Shaman Essence Drain - 01 Act 1 Boss (Lv 14)",
+  "passives": [
+    {
+      "id": "shapeshifting35",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "shapeshifting37",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "AscendancyDruid2Start",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "shapeshifting36",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "shapeshifting26",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "shapeshifting8",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "shapeshifting24_",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "shapeshifting29",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "strength4",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "intelligence34",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "attributes31",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "placeholder2",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "strength5",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "strength7",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "shapeshifting23",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "strength6",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "templar598",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "strength8",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 1 (Act 1 Boss, Lv 14)"
+    }
+  ],
+  "skills": [
+    {
+      "additional_text": "Level 5 | Uncut Tier 0 \u2014 Leveling skill (pivot to Essence Drain at Lv 65)",
+      "id": "Metadata/Items/Gems/SkillGemBearMaul",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemConcentratedEffect",
+        "Metadata/Items/Gems/SupportGemMartialTempo"
+      ]
+    },
+    {
+      "additional_text": "Level 5",
+      "id": "Metadata/Items/Gem/SkillGemIronWard"
+    }
+  ]
+}

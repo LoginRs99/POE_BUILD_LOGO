@@ -1,0 +1,219 @@
+{
+  "ascendancy": "Druid2",
+  "author": "PoE2 Build Engine",
+  "description": "Stage 2/6: Act 2 Boss (Level 28)\nMain Skill: Maul (Uncut Gem Tier 0)\nSupports: Concentrated Area, Rapid Attacks I\nSpirit Buffs: Iron Ward\nGear Profile: Talisman / life_armour\nTarget Stats: DPS 869 | Life 881 / ES 30 | Res 70/75/70%\nRespecs from previous stage: 0 passive nodes\nLeveling Skill: Keep using Maul until pivoting to Essence Drain at Lv 65.",
+  "inventory_slots": [
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Chest\nMaraketh Cuirass}}\n\n<rgb(136, 136, 255)>{+65 to maximum Life}\n<rgb(136, 136, 255)>{+102 to Armour}\n<rgb(136, 136, 255)>{30% increased Armour}\n<rgb(136, 136, 255)>{+16% to Cold Resistance}\n<rgb(136, 136, 255)>{+16% to Lightning Resistance}\n<rgb(136, 136, 255)>{+26% of Armour also applies to Elemental Damage}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Belt\nPlate Belt}}\n\n<rgb(136, 136, 255)>{+154 to Armour}\n<rgb(136, 136, 255)>{Has 1 Charm Slot}\n<rgb(136, 136, 255)>{+57 to maximum Life}\n<rgb(136, 136, 255)>{+112 to Armour}\n<rgb(136, 136, 255)>{+16% to Fire Resistance}\n<rgb(136, 136, 255)>{+16% to Cold Resistance}\n<rgb(136, 136, 255)>{+10 to Strength}",
+      "inventory_id": "Belt1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Weapon\nFrenzied Talisman}}\n\n<rgb(136, 136, 255)>{52% increased Physical Damage}\n<rgb(136, 136, 255)>{Adds 17 to 29 Physical Damage}\n<rgb(136, 136, 255)>{8% increased Attack Speed}\n<rgb(136, 136, 255)>{+2 to Level of all Melee Skills}",
+      "inventory_id": "Weapon1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Helm\nWrapped Greathelm}}\n\n<rgb(136, 136, 255)>{+55 to maximum Life}\n<rgb(136, 136, 255)>{+73 to Armour}\n<rgb(136, 136, 255)>{28% increased Armour}\n<rgb(136, 136, 255)>{+16% to Fire Resistance}\n<rgb(136, 136, 255)>{+16% to Cold Resistance}\n<rgb(136, 136, 255)>{+10 to Intelligence}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Ring II\nAmethyst Ring}}\n\n<rgb(136, 136, 255)>{+9% to Chaos Resistance}\n<rgb(136, 136, 255)>{+46 to maximum Life}\n<rgb(136, 136, 255)>{Adds 6 to 10 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{+16% to Cold Resistance}\n<rgb(136, 136, 255)>{+16% to Lightning Resistance}\n<rgb(136, 136, 255)>{+10 to Intelligence}",
+      "inventory_id": "Ring2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Amulet\nStellar Amulet}}\n\n<rgb(136, 136, 255)>{+6 to all Attributes}\n<rgb(136, 136, 255)>{+48 to maximum Life}\n<rgb(136, 136, 255)>{+27 to maximum Energy Shield}\n<rgb(136, 136, 255)>{16% increased Armour}\n<rgb(136, 136, 255)>{+6 to all Attributes}\n<rgb(136, 136, 255)>{+16% to Fire Resistance}\n<rgb(136, 136, 255)>{18% increased Mana Regeneration Rate}",
+      "inventory_id": "Amulet1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Boots\nBronze Greaves}}\n\n<rgb(136, 136, 255)>{10% increased Movement Speed}\n<rgb(136, 136, 255)>{+48 to maximum Life}\n<rgb(136, 136, 255)>{28% increased Armour}\n<rgb(136, 136, 255)>{+16% to Fire Resistance}\n<rgb(136, 136, 255)>{+16% to Lightning Resistance}\n<rgb(136, 136, 255)>{+20% of Armour also applies to Elemental Damage}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Weapon\nFrenzied Talisman}}\n\n<rgb(136, 136, 255)>{52% increased Physical Damage}\n<rgb(136, 136, 255)>{Adds 17 to 29 Physical Damage}\n<rgb(136, 136, 255)>{8% increased Attack Speed}\n<rgb(136, 136, 255)>{+2 to Level of all Melee Skills}",
+      "inventory_id": "Weapon2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Gloves\nTempered Mitts}}\n\n<rgb(136, 136, 255)>{+48 to maximum Life}\n<rgb(136, 136, 255)>{Adds 6 to 10 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{28% increased Armour}\n<rgb(136, 136, 255)>{+16% to Lightning Resistance}\n<rgb(136, 136, 255)>{+16% to Cold Resistance}\n<rgb(136, 136, 255)>{6% increased Attack Speed}",
+      "inventory_id": "Gloves1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Ring I\nAmethyst Ring}}\n\n<rgb(136, 136, 255)>{+9% to Chaos Resistance}\n<rgb(136, 136, 255)>{+46 to maximum Life}\n<rgb(136, 136, 255)>{Adds 6 to 10 Physical Damage to Attacks}\n<rgb(136, 136, 255)>{+16% to Fire Resistance}\n<rgb(136, 136, 255)>{+16% to Lightning Resistance}\n<rgb(136, 136, 255)>{+10 to Dexterity}",
+      "inventory_id": "Ring1",
+      "slot_x": 0
+    }
+  ],
+  "name": "Shaman Essence Drain - 02 Act 2 Boss (Lv 28)",
+  "passives": [
+    {
+      "id": "criticals25_",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 2 (Act 2 Boss, Lv 28)"
+    },
+    {
+      "id": "shapeshifting37",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "shapeshifting30",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 2 (Act 2 Boss, Lv 28)"
+    },
+    {
+      "id": "melee5",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 2 (Act 2 Boss, Lv 28)"
+    },
+    {
+      "id": "shapeshifting29",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "strength5",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "placeholder2",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "shapeshifting23",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "strength6",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "AscendancyDruid2Small8",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 2 (Act 2 Boss, Lv 28)"
+    },
+    {
+      "id": "AscendancyDruid2Notable8",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 2 (Act 2 Boss, Lv 28)"
+    },
+    {
+      "id": "criticals2_",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 2 (Act 2 Boss, Lv 28)"
+    },
+    {
+      "id": "strength7",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "melee32",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 2 (Act 2 Boss, Lv 28)"
+    },
+    {
+      "id": "shapeshifting28",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 2 (Act 2 Boss, Lv 28)"
+    },
+    {
+      "id": "shapeshifting26",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "shapeshifting36",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "melee7",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 2 (Act 2 Boss, Lv 28)"
+    },
+    {
+      "id": "shapeshifting35",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "shapeshifting24_",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "attributes31",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "intelligence34",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "strength4",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "AscendancyDruid2Start",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "shapeshifting27",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 2 (Act 2 Boss, Lv 28)"
+    },
+    {
+      "id": "shapeshifting31",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 2 (Act 2 Boss, Lv 28)"
+    },
+    {
+      "id": "shapeshifting8",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "templar598",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "strength8",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    }
+  ],
+  "skills": [
+    {
+      "additional_text": "Level 8 | Uncut Tier 0 \u2014 Leveling skill (pivot to Essence Drain at Lv 65)",
+      "id": "Metadata/Items/Gems/SkillGemBearMaul",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemConcentratedEffect",
+        "Metadata/Items/Gems/SupportGemMartialTempo"
+      ]
+    },
+    {
+      "additional_text": "Level 8",
+      "id": "Metadata/Items/Gem/SkillGemIronWard"
+    }
+  ]
+}

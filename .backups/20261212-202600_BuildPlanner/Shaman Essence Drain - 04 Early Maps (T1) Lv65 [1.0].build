@@ -1,0 +1,617 @@
+{
+  "ascendancy": "Druid2",
+  "author": "PoE2 Build Engine",
+  "description": "Stage 4/6: Early Maps (T1) (Level 65)\nMain Skill: Essence Drain (Uncut Gem Tier 3)\nSupports: Considered Casting, Swift Affliction II, Zenith II, Deliberation\nSpirit Buffs: Withering Presence, Convalescence, Mana Remnants\nGear Profile: Wand / es_hybrid\nTarget Stats: DPS 12,694 | Life 1,925 / ES 5,868 | Res 75/75/75%\nRespecs from previous stage: 42 passive nodes\nSKILL PIVOT: Swap from Maul to Essence Drain here!\nAmulet Anoint: Potent Incantation\nKeystones: Mind Over Matter",
+  "inventory_slots": [
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Ring I\nPrismatic Ring}}\n\n<rgb(136, 136, 255)>{+9% to all Elemental Resistances}\n<rgb(136, 136, 255)>{+102 to maximum Life}\n<rgb(136, 136, 255)>{22% increased Chaos Damage}\n<rgb(136, 136, 255)>{+136 to maximum Mana}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{17% increased Cast Speed}",
+      "inventory_id": "Ring1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Ring II\nPrismatic Ring}}\n\n<rgb(136, 136, 255)>{+9% to all Elemental Resistances}\n<rgb(136, 136, 255)>{+102 to maximum Life}\n<rgb(136, 136, 255)>{+136 to maximum Mana}\n<rgb(136, 136, 255)>{22% increased Chaos Damage}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{45% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{+17% to Chaos Resistance}",
+      "inventory_id": "Ring2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Amulet\nSolar Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Potent Incantation}\n<rgb(136, 136, 255)>{+13 to Spirit}\n<rgb(136, 136, 255)>{+108 to maximum Life}\n<rgb(136, 136, 255)>{+37 to Spirit}\n<rgb(136, 136, 255)>{22% increased Spell Damage}\n<rgb(136, 136, 255)>{+15 to all Attributes}\n<rgb(136, 136, 255)>{+1 to Level of all Spell Skills}\n<rgb(136, 136, 255)>{45% increased Mana Regeneration Rate}",
+      "inventory_id": "Amulet1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Belt\nFine Belt}}\n\n<rgb(136, 136, 255)>{Has 2 Charm Slots}\n<rgb(136, 136, 255)>{Flasks gain 0.28 charges per Second}\n<rgb(136, 136, 255)>{+126 to maximum Life}\n<rgb(136, 136, 255)>{+89 to maximum Mana}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+17% to Chaos Resistance}",
+      "inventory_id": "Belt1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Weapon\nDueling Wand}}\n\n<rgb(184, 218, 241)>{50% increased Spell Damage}\n<rgb(184, 218, 241)>{Bonded: 15% increased Immobilisation Buildup}\n<rgb(136, 136, 255)>{Grants Skill: Level 16 Spellslinger}\n<rgb(136, 136, 255)>{43% more Spell Damage}\n<rgb(136, 136, 255)>{+2 to Level of all Chaos Spell Skills}\n<rgb(136, 136, 255)>{+126 to maximum Mana}\n<rgb(136, 136, 255)>{21% increased Cast Speed}\n<rgb(136, 136, 255)>{45% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{+24 to Intelligence}",
+      "inventory_id": "Weapon1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Helm\nSkycrown Tiara}}\n\n<rgb(184, 218, 241)>{18% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(136, 136, 255)>{+123 to maximum Life}\n<rgb(136, 136, 255)>{+54 to maximum Energy Shield}\n<rgb(136, 136, 255)>{70% increased Energy Shield}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+17% to Chaos Resistance}",
+      "inventory_id": "Helm1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Focus\nDruidic Focus}}\n\n<rgb(184, 218, 241)>{18% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(136, 136, 255)>{16% more Spell Damage}\n<rgb(136, 136, 255)>{+1 to Level of all Spell Skills}\n<rgb(136, 136, 255)>{+67 to maximum Energy Shield}\n<rgb(136, 136, 255)>{23% increased Cast Speed}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{45% increased Mana Regeneration Rate}",
+      "inventory_id": "Offhand1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Chest\nVile Robe}}\n\n<rgb(184, 218, 241)>{18% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Life}\n<rgb(184, 218, 241)>{+75 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +40 to maximum Mana}\n<rgb(136, 136, 255)>{+70 to maximum Energy Shield}\n<rgb(136, 136, 255)>{76% increased Energy Shield}\n<rgb(136, 136, 255)>{+38 to Spirit}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}",
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Gloves\nGrim Gloves}}\n\n<rgb(184, 218, 241)>{18% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(136, 136, 255)>{+108 to maximum Life}\n<rgb(136, 136, 255)>{+44 to maximum Energy Shield}\n<rgb(136, 136, 255)>{70% increased Energy Shield}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+33% to Cold Resistance}\n<rgb(136, 136, 255)>{+17% to Chaos Resistance}",
+      "inventory_id": "Gloves1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Boots\nBound Sandals}}\n\n<rgb(184, 218, 241)>{18% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(136, 136, 255)>{25% increased Movement Speed}\n<rgb(136, 136, 255)>{+108 to maximum Life}\n<rgb(136, 136, 255)>{70% increased Energy Shield}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+33% to Lightning Resistance}\n<rgb(136, 136, 255)>{+17% to Chaos Resistance}",
+      "inventory_id": "Boots1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Experimenter's Stone Charm of the Brewer}}\n\n<rgb(136, 136, 255)>{Used when you become Stunned}\n<rgb(136, 136, 255)>{38% increased Duration}\n<rgb(136, 136, 255)>{28% reduced Charges per use}",
+      "inventory_id": "Flask1",
+      "slot_x": 3
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Weapon\nDueling Wand}}\n\n<rgb(184, 218, 241)>{50% increased Spell Damage}\n<rgb(184, 218, 241)>{Bonded: 15% increased Immobilisation Buildup}\n<rgb(136, 136, 255)>{Grants Skill: Level 16 Spellslinger}\n<rgb(136, 136, 255)>{43% more Spell Damage}\n<rgb(136, 136, 255)>{+2 to Level of all Chaos Spell Skills}\n<rgb(136, 136, 255)>{+126 to maximum Mana}\n<rgb(136, 136, 255)>{21% increased Cast Speed}\n<rgb(136, 136, 255)>{45% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{+24 to Intelligence}",
+      "inventory_id": "Weapon2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(255, 255, 119)>{<b>{Engine Focus\nDruidic Focus}}\n\n<rgb(184, 218, 241)>{18% increased Armour, Evasion and Energy Shield}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Life}\n<rgb(184, 218, 241)>{Bonded: +20 to maximum Mana}\n<rgb(136, 136, 255)>{16% more Spell Damage}\n<rgb(136, 136, 255)>{+1 to Level of all Spell Skills}\n<rgb(136, 136, 255)>{+67 to maximum Energy Shield}\n<rgb(136, 136, 255)>{23% increased Cast Speed}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{45% increased Mana Regeneration Rate}",
+      "inventory_id": "Offhand2",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Saturated Ultimate Mana Flask}}\n\n<rgb(136, 136, 255)>{78% increased Amount Recovered}",
+      "inventory_id": "Flask1",
+      "slot_x": 1
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Saturated Ultimate Life Flask}}\n\n<rgb(136, 136, 255)>{78% increased Amount Recovered}",
+      "inventory_id": "Flask1",
+      "slot_x": 0
+    },
+    {
+      "additional_text": "<rgb(136, 136, 255)>{<b>{Experimenter's Thawing Charm of the Brewer}}\n\n<rgb(136, 136, 255)>{Used when you become Frozen}\n<rgb(136, 136, 255)>{38% increased Duration}\n<rgb(136, 136, 255)>{28% reduced Charges per use}",
+      "inventory_id": "Flask1",
+      "slot_x": 2
+    }
+  ],
+  "name": "Shaman Essence Drain - 04 Early Maps (T1) (Lv 65)",
+  "passives": [
+    {
+      "id": "minion_defence2",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "jewel_slot2012",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield42__",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "strength95",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "criticals25_",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 2 (Act 2 Boss, Lv 28)"
+    },
+    {
+      "id": "shapeshifting37",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "energy_shield39",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "attributes49",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield_and_armour14",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "attributes52",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield_and_armour19",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "intelligence30",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "placeholder2",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "attributes4",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield_and_armour9",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "AscendancyDruid2Small8",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 2 (Act 2 Boss, Lv 28)"
+    },
+    {
+      "id": "stun_threshold_from_energy_shield8",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield_and_armour8",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "attributes79",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "intelligence31",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield_and_armour3",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield_and_armour52",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "AscendancyDruid2Start",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "shapeshifting36",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "intelligence33_",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "stun_threshold_from_energy_shield7",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "AscendancyDruid2Notable6",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "intelligence34",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "strength4",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "oracle_forbidden_path1_",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield_and_armour24",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "attributes54_",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "strength8",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "energy_shield29",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "AscendancyDruid2Notable8",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 2 (Act 2 Boss, Lv 28)"
+    },
+    {
+      "id": "companions43",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "AscendancyDruid2Small6",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield43",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "AscendancyDruid2Small3",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "AscendancyDruid2Notable3",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield_and_armour23",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "strength7",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "intelligence75_",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield_and_armour53",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield_and_armour16_",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield_and_armour41",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "stun_threshold_from_energy_shield12",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "strength46",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "intelligence29",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "intelligence74",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "intelligence2",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "templar598",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "oracle_strength_spell4",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "minion_defence22_",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "strength5",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "energy_shield_recovery32_",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "attributes55",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield_and_armour45_",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "intelligence40",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "strength6",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "energy_shield_and_armour21",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "oracle_strength_spell1_",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield38",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "attributes14",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "shapeshifting35",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "intelligence8",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield_and_armour42",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "minion_defence3",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "oracle_strength_spell3",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "criticals2_",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 2 (Act 2 Boss, Lv 28)"
+    },
+    {
+      "id": "intelligence32",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "strength13",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "mana_regeneration13",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield_and_armour22",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield_and_armour20",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield_and_armour13",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "intelligence49",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "oracle_strength_spell2",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "intelligence76",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "attributes53",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "placeholder1",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "passive_keystone_mind_over_matter",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield_and_armour18",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "companions44",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "attributes31",
+      "weapon_set": 0,
+      "additional_text": "Keep from Stage 1 (Act 1 Boss, Lv 14)"
+    },
+    {
+      "id": "templar_druid_notable2",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "strength51",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "companions50",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield41",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield_and_armour4",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "strength44",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield_and_armour46",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "energy_shield_and_armour17",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    },
+    {
+      "id": "attributes80",
+      "weapon_set": 0,
+      "additional_text": "NEW in Stage 4 (Early Maps (T1), Lv 65)"
+    }
+  ],
+  "skills": [
+    {
+      "additional_text": "Level 15, 20% Quality | Uncut Tier 3 \u2014 PIVOT from Maul here!",
+      "id": "Metadata/Items/Gems/SkillGemEssenceDrain",
+      "support_skills": [
+        "Metadata/Items/Gem/SupportGemConsideredCasting",
+        "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo",
+        "Metadata/Items/Gem/SupportGemZenithTwo",
+        "Metadata/Items/Gem/SupportGemDeliberation"
+      ]
+    },
+    {
+      "additional_text": "Level 15, 20% Quality",
+      "id": "Metadata/Items/Gem/SkillGemWitheringPresence"
+    },
+    {
+      "additional_text": "Level 15, 20% Quality",
+      "id": "Metadata/Items/Gem/SkillGemConvalescence"
+    },
+    {
+      "additional_text": "Level 15, 20% Quality",
+      "id": "Metadata/Items/Gem/SkillGemManaRemnants"
+    },
+    {
+      "additional_text": "Level 15, 20% Quality",
+      "id": "Metadata/Items/Gems/SkillGemDespair",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemHeightenedCurse",
+        "Metadata/Items/Gem/SupportGemFocusedCurse"
+      ]
+    },
+    {
+      "additional_text": "Level 15, 20% Quality",
+      "id": "Metadata/Items/Gem/SkillGemDarkEffigy",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemChaosMastery",
+        "Metadata/Items/Gems/SupportGemChaosInfusion"
+      ]
+    },
+    {
+      "additional_text": "Level 15, 20% Quality",
+      "id": "Metadata/Items/Gems/SkillGemContagion",
+      "support_skills": [
+        "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+        "Metadata/Items/Gems/SupportGemPersistenceTwo",
+        "Metadata/Items/Gems/SupportGemUnleash"
+      ]
+    },
+    {
+      "additional_text": "Level 15",
+      "id": "Metadata/Items/Gem/SkillGemSpellslinger"
+    },
+    {
+      "additional_text": "Level 15",
+      "id": "Metadata/Items/Gem/SkillGemSpellslinger"
+    }
+  ]
+}
